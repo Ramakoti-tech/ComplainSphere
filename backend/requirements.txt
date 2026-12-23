@@ -2,5 +2,7 @@ Flask
 Flask-Cors
 python-dotenv
 psycopg[binary]
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
 sentence-transformers
 gunicorn
