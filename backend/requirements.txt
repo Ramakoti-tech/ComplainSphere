@@ -1,0 +1,6 @@
+Flask
+Flask-Cors
+python-dotenv
+psycopg[binary]
+sentence-transformers
+gunicorn
